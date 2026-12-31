@@ -1,0 +1,34 @@
+{
+  "name": "lumident",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview",
+    "images": "node scripts/images.mjs",
+    "qa": "node scripts/qa.mjs",
+    "qa:flow": "node scripts/qa-flow.mjs",
+    "qa:a11y": "node scripts/qa-a11y.mjs",
+    "brand": "node scripts/brand.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.3",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright": "1.66.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.4.6"
+  }
+}

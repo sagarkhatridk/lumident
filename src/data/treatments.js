@@ -1,0 +1,173 @@
+// Conservative, general information. No outcome is promised anywhere in this file.
+export const treatments = [
+  {
+    slug: 'cosmetic-dentistry', name: 'Cosmetic dentistry', image: 'shade-hold',
+    alt: 'Gloved hands holding a row of tooth shade samples up to the light',
+    line: 'Small, considered changes to shape, shade and proportion.',
+    title: 'Cosmetic dentistry, starting with what you would keep',
+    intro: 'Most people who ask about cosmetic work want one thing to stop catching their eye: a chipped edge, a dark tooth, a gap that has slowly widened. We begin there, and we begin with the least invasive option that could reasonably help.',
+    involves: [
+      'Cosmetic dentistry is a group of treatments, not one procedure. It can mean composite bonding, where tooth-coloured resin is shaped onto the tooth, or porcelain veneers, which are thin facings made to cover the front surface. Reshaping, whitening and replacing old visible fillings also belong here.',
+      'Some of these are reversible and some are not. Veneers often require a layer of enamel to be removed, and enamel does not grow back. We explain that distinction before anything else.',
+    ],
+    benefit: ['Chipped, worn or uneven front teeth', 'A single tooth that has changed colour', 'Small gaps you would like to close', 'Older fillings that no longer match'],
+    pause: 'Active decay, gum disease or heavy grinding needs attention first. Cosmetic work placed over an unsettled mouth tends not to last.',
+    process: [
+      ['Look and listen', 'We photograph your teeth, check their health and ask what you notice when you see them.'],
+      ['Plan together', 'You see the options side by side, including doing nothing, with the upkeep each one needs.'],
+      ['Preview', 'Where it is useful, we make a temporary mock-up so you can judge shape before committing.'],
+      ['Treatment and review', 'Work is completed over the agreed visits, then checked once you have lived with it.'],
+    ],
+    faqs: [
+      ['Will it look obvious?', 'We aim for work that suits your face and neighbouring teeth. We discuss shape and shade with you before anything permanent is done, and you can ask for changes at the mock-up stage.'],
+      ['How long do veneers or bonding last?', 'It varies with the material, your bite and your habits. Both can chip or stain and will need maintenance or replacement in time. We will talk through what that may mean for you.'],
+      ['Can I change my mind?', 'Yes, at any point before treatment. Bonding is often reversible. Veneers usually are not, which is why we never plan them in a single visit.'],
+    ],
+  },
+  {
+    slug: 'dental-implants', name: 'Dental implants', image: 'implant',
+    alt: 'A single implant crown on its post, held up by a gloved hand against black',
+    line: 'A fixed replacement for a missing tooth, planned slowly.',
+    title: 'Dental implants, planned long before they are placed',
+    intro: 'An implant is a small post placed in the jaw to support a replacement tooth. The surgery is one appointment. The planning around it is most of the work, and it is where we spend our time.',
+    involves: [
+      'A titanium or ceramic post takes the place of the missing root. Once the bone has healed around it, a connector and crown are fitted on top. Implants can also support a bridge or help hold a denture in place.',
+      'Healing often takes several months and differs from person to person. Some people need additional treatment first to support the bone or gums. Implants are surgery, and they carry risks, including infection and the implant failing to bond with the bone.',
+    ],
+    benefit: ['One or more missing teeth', 'A loose denture that is hard to live with', 'A failing tooth that cannot be saved', 'People who prefer not to alter neighbouring teeth'],
+    pause: 'Smoking, uncontrolled diabetes, untreated gum disease and some medicines can affect healing. We may advise a bridge, a denture or a delay instead.',
+    process: [
+      ['Assessment', 'Examination, medical history and imaging to see how much bone there is and what lies near it.'],
+      ['Written plan', 'You receive the sequence, the alternatives, the risks and the full cost in writing.'],
+      ['Placement', 'The implant is placed under local anaesthetic, with aftercare instructions to take home.'],
+      ['Healing, then the crown', 'We review healing before the final tooth is made and fitted.'],
+    ],
+    faqs: [
+      ['Does it hurt?', 'The area is numbed first, so you should feel pressure more than pain. Some soreness and swelling afterwards is common. We explain how to manage it and when to call us.'],
+      ['How long does the whole process take?', 'Often between three and nine months, depending on healing and whether other treatment is needed first. We give you a personal estimate after your assessment.'],
+      ['Do implants need looking after?', 'Yes. They cannot decay, but the gum and bone around them can become diseased. Daily cleaning and regular reviews matter as much as they do for natural teeth.'],
+    ],
+  },
+  {
+    slug: 'clear-aligners', name: 'Clear aligners', image: 'aligner',
+    alt: 'A raised hand holding a clear aligner against a pale wall',
+    line: 'Gradual straightening with removable, transparent trays.',
+    title: 'Clear aligners, for people who will actually wear them',
+    intro: 'Aligners work by moving teeth a fraction of a millimetre at a time. They suit many adults well. They also ask something of you every single day, and we would rather discuss that at the start.',
+    involves: [
+      'We scan your teeth and plan their movement digitally. You then wear a series of thin, removable trays, each slightly different from the last. Small tooth-coloured attachments are often bonded to certain teeth to help the trays grip.',
+      'Trays usually need to be worn for 20 to 22 hours a day and removed for meals. Once movement is complete, retainers are needed long term, because teeth tend to drift back.',
+    ],
+    benefit: ['Mild to moderate crowding', 'Gaps between teeth', 'Teeth that have shifted after earlier orthodontics', 'People who want to remove trays to eat and clean'],
+    pause: 'Complex bite problems are sometimes better served by fixed braces or a specialist orthodontist. If so, we will refer you.',
+    process: [
+      ['Scan and suitability', 'A digital scan, X-rays where needed, and a direct answer about whether aligners fit your case.'],
+      ['Review the plan', 'You see the proposed movement and an estimated timeline before trays are ordered.'],
+      ['Wear and check in', 'You change trays at home as advised and see us at regular intervals.'],
+      ['Hold the position', 'We fit retainers and explain how often to wear them.'],
+    ],
+    faqs: [
+      ['How long will treatment take?', 'Many courses run between six and eighteen months. Yours depends on how far the teeth need to move and how consistently the trays are worn.'],
+      ['Are they uncomfortable?', 'Expect pressure or tenderness for a few days with each new tray. Speech can feel a little different at first, and most people adapt.'],
+      ['Can everyone have aligners?', 'No. Gum disease, decay and certain bite patterns need a different approach or need treating first.'],
+    ],
+  },
+  {
+    slug: 'teeth-whitening', name: 'Teeth whitening', image: 'shade-tabs',
+    alt: 'Tooth shade tabs lined up in their holder on a wooden surface',
+    line: 'A lighter shade, judged in daylight and agreed in advance.',
+    title: 'Teeth whitening, measured against daylight',
+    intro: 'Teeth are not naturally paper white. They range through ivory, honey and grey, and they look different under every lamp. We record your shade in neutral light before we start, so any change can be judged fairly.',
+    involves: [
+      'Whitening uses a peroxide-based gel that breaks down stains inside the enamel. We usually suggest custom trays worn at home for a set period, because the change is gradual and you can stop when you are comfortable.',
+      'It works on natural teeth only. Crowns, veneers and fillings keep their colour, so existing dental work may need to be matched afterwards.',
+    ],
+    benefit: ['Yellowing linked to age, tea, coffee or red wine', 'People planning new visible dental work', 'Healthy teeth and gums with even discolouration', 'Anyone wanting a modest, gradual change'],
+    pause: 'We do not whiten during pregnancy or for anyone under 18. Decay, exposed roots and very sensitive teeth need attention first.',
+    process: [
+      ['Health check', 'We look for decay, cracks and gum problems, and for the cause of the discolouration.'],
+      ['Shade record', 'Your starting shade is matched and photographed in neutral light.'],
+      ['Custom trays', 'Trays are made to fit your teeth so the gel stays off your gums.'],
+      ['Review', 'We compare against the record and talk about upkeep.'],
+    ],
+    faqs: [
+      ['Will it make my teeth sensitive?', 'Temporary sensitivity is common and usually settles after treatment stops. We can adjust the strength or spacing if it bothers you.'],
+      ['How white will my teeth go?', 'Nobody can say precisely. Yellow tones tend to respond better than grey ones. We will give you a realistic range, not a number.'],
+      ['How long does it last?', 'The effect fades gradually, faster with smoking and strongly coloured food and drink. Occasional top-ups are normal.'],
+    ],
+  },
+  {
+    slug: 'general-dentistry', name: 'General dentistry', image: 'instruments',
+    alt: 'Six steel dental instruments laid out in a row on a pale surface',
+    line: 'Examinations, fillings and the everyday care teeth need.',
+    title: 'General dentistry, with time to do it properly',
+    intro: 'This is the ordinary, important part of what a dentist does: looking carefully, noticing early and treating what needs to be treated. We book longer examinations than most so there is room for questions.',
+    involves: [
+      'General dentistry covers routine examinations, X-rays when they are justified, fillings, treatment for toothache, root canal treatment and extractions when a tooth cannot be kept.',
+      'After each examination you leave with a short written summary: what we saw, what we would do now, what can wait and what we will keep an eye on.',
+    ],
+    benefit: ['Anyone due an examination', 'Toothache, sensitivity or a broken filling', 'People returning after several years away', 'Anyone wanting a second opinion'],
+    pause: 'If something falls outside what we do well, we refer you to a specialist and stay in touch with them.',
+    process: [
+      ['Conversation', 'Medical history, recent symptoms and anything you are worried about.'],
+      ['Examination', 'Teeth, gums, bite, jaw and the soft tissues of the mouth.'],
+      ['Explanation', 'We show you photographs or X-rays and explain them in plain words.'],
+      ['Your summary', 'A written note of findings, priorities and costs to take home.'],
+    ],
+    faqs: [
+      ['How often should I come?', 'It depends on your risk of decay and gum disease. For some people that is every three months, for others every two years. We set the interval with you.'],
+      ['Do I need X-rays every time?', 'No. We take them when they would change what we do, and we keep the dose as low as we reasonably can.'],
+      ['I have not been in years. Is that a problem?', 'Not at all. We start with a conversation and an examination, and we leave the lecture out.'],
+    ],
+  },
+  {
+    slug: 'preventive-care', name: 'Preventive care', image: 'brushes',
+    alt: 'Wooden toothbrushes in a ribbed ceramic cup beside a bar of soap',
+    line: 'Hygiene visits and habits that keep treatment to a minimum.',
+    title: 'Preventive care, or how to need us less',
+    intro: 'Decay and gum disease are largely preventable, and most of the prevention happens at your own bathroom sink. Our part is to clean what a brush cannot reach and to help you with the rest.',
+    involves: [
+      'A hygiene visit includes a gum assessment, removal of plaque and hardened tartar, and polishing where it helps. We may also suggest fluoride varnish or sealants for teeth at higher risk.',
+      'We then look at how you clean, what you eat and drink, and which two or three changes would make the most difference for you.',
+    ],
+    benefit: ['Everyone with teeth, at any age', 'Bleeding or tender gums', 'People with implants, bridges or braces', 'Anyone who has needed several fillings recently'],
+    pause: 'Gums that bleed for more than a week or two, or teeth that feel loose, need an examination and not just a clean.',
+    process: [
+      ['Measure', 'We chart gum health so that change can be tracked from visit to visit.'],
+      ['Clean', 'Careful removal of deposits, with numbing gel available if you are sensitive.'],
+      ['Coach', 'You try brushes and interdental tools with us, in front of a mirror.'],
+      ['Set the interval', 'We agree when to see you next, based on your gums and not on a fixed rule.'],
+    ],
+    faqs: [
+      ['Is professional cleaning uncomfortable?', 'It can be if gums are inflamed. Tell us early, because we can slow down, numb the area or split the visit in two.'],
+      ['Electric or manual toothbrush?', 'Either can work well. Electric brushes make good technique easier for many people. The two minutes matter more than the model.'],
+      ['Do I need mouthwash?', 'Usually not, if you brush twice a day with fluoride toothpaste and clean between your teeth.'],
+    ],
+  },
+  {
+    slug: 'restorative-dentistry', name: 'Restorative dentistry', image: 'bridge',
+    alt: 'Upper and lower dental restorations on models, on a black reflective surface',
+    line: 'Repairing teeth that are broken, worn or heavily filled.',
+    title: 'Restorative dentistry, keeping what can be kept',
+    intro: 'When a tooth is cracked, worn down or mostly filling, the question is how to make it work again while keeping as much of it as possible. There is often more than one good answer.',
+    involves: [
+      'Restorations include inlays and onlays, which rebuild part of a tooth, crowns, which cover all of it, and bridges and dentures, which replace missing teeth. They may be made from ceramic, composite, metal or a combination.',
+      'Each option trades something. A crown is strong, but it usually means removing healthy tooth. An onlay keeps more of the tooth, but it is not suitable for every break. We show you the trade before you choose.',
+    ],
+    benefit: ['Cracked or broken teeth', 'Large fillings that keep failing', 'Teeth worn by grinding or acid', 'One or several missing teeth'],
+    pause: 'Some teeth are too damaged to restore predictably. When that is the case we say so, and we discuss replacement.',
+    process: [
+      ['Find the cause', 'We ask why the tooth failed, because the repair will face the same forces.'],
+      ['Compare options', 'Materials, tooth removal, expected upkeep and cost, set out side by side.'],
+      ['Prepare and protect', 'The tooth is shaped and scanned, and a temporary cover is fitted if needed.'],
+      ['Fit and adjust', 'We check the fit, the shade and your bite, then review it a few weeks later.'],
+    ],
+    faqs: [
+      ['How long will a crown last?', 'Many last ten years or longer, and some fail sooner. Bite, hygiene and the condition of the tooth underneath all play a part.'],
+      ['Should I replace old silver fillings?', 'Not simply because they are old or silver. If they are sound, removing them can cost healthy tooth. We suggest replacement when there is a clinical reason or when you ask for one.'],
+      ['What if I grind my teeth?', 'We plan for it. That may mean a different material or a night guard to protect the work.'],
+    ],
+  },
+]
+
+export const bySlug = Object.fromEntries(treatments.map((t) => [t.slug, t]))
