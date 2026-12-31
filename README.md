@@ -39,6 +39,10 @@ The scripts need Playwright's Chromium: `npx playwright install chromium`.
 | `scripts/photos.json` | Photo sources and credits; `npm run images` downloads and resizes them |
 | `scripts/postbuild.mjs` | Prerendering, Open Graph tags, sitemap, robots, 404 page |
 
+## Deploy
+
+`.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main` or `master`. It has no effect until the project is pushed to a GitHub repo with Pages set to "GitHub Actions". Full steps, including the subdomain, are in `actoelevate-playbook/deploy.md`.
+
 ## Turning the demo into a real site
 
 - **Contact details:** replace everything in `site.js`. Setting `demo: false` makes the WhatsApp button open a real chat.
